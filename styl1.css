@@ -1,0 +1,96 @@
+* {
+    font-family: "Trebuchet MS", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+ footer {
+    background-color: #7986CB;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 45% 55%;
+    min-height: 500px;
+}
+
+aside {
+    background-color: #C5CAE9;
+    padding: 20px;
+    height: 600px;
+    overflow: auto;
+}
+
+.opona {
+    background-color: #9FA8DA;
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.opona img {
+    width: 60px;
+    margin-right: 20px;
+}
+
+.price {
+    font-weight: bold;
+}
+
+.prawa {
+    display: grid;
+    grid-template-rows: 60% 40%;
+}
+
+.sekcja1 {
+    background-color: #9FA8DA;
+    padding: 30px;
+}
+
+.duza-opona {
+    float: right;
+    width: 200px;
+    margin-left: 20px;
+}
+
+.cena {
+    color: #7986CB;
+    font-size: 140%;
+    font-weight: bold;
+}
+
+.sekcja2 {
+    background-color: #7986CB;
+    color: white;
+    padding: 30px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 0;
+}
+.duza-opona{
+    position: absolute;
+    justify-content: left;
+    display: flex;
+    margin-top: -30px;
+}
+.okak{
+    justify-content: center;
+    display: flex;
+    font-weight: bold;
+}
+
+.zamowienie{
+    justify-content: center;
+    display: flex;
+    font-weight: bold;
+}

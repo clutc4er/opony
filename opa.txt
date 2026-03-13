@@ -1,0 +1,7 @@
+SELECT * FROM `opony` order by cena ASC limit 10;
+
+SELECT producent,model,sezon,cena FROM `opony` WHERE nr_kat = 9;
+
+SELECT zamowienie.id_zam,zamowienie.ilosc, opony.model FROM `zamowienie` inner join opony on zamowienie.nr_kat=opony.nr_kat order by rand(zamowienie.nr_kat) limit 1;
+
+UPDATE opony SET cena = cena * 0.75 WHERE sezon = 'letnie';
